@@ -6,6 +6,7 @@
 
 | 날짜 | 리포트 |
 |---|---|
+| 2026-12-23 | [PDF](reports/2026/report_20261223.pdf) |
 | 2026-12-22 | [PDF](reports/2026/report_20261222.pdf) |
 | 2026-12-21 | [PDF](reports/2026/report_20261221.pdf) |
 | 2026-12-18 | [PDF](reports/2026/report_20261218.pdf) |
